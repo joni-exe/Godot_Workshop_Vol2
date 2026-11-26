@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://qe3pyppjxkdf"]
+
+[ext_resource type="PackedScene" uid="uid://bfp8h6yq4a676" path="res://Scenes/player.tscn" id="1_5cjrv"]
+[ext_resource type="Texture2D" uid="uid://csv4tiue3gro7" path="res://Sprites/ARCH.png" id="2_j0p05"]
+[ext_resource type="PackedScene" uid="uid://651ekch2h7mc" path="res://Scenes/enemy.tscn" id="3_5nsto"]
+[ext_resource type="Resource" uid="uid://b1g21xnmy0vbl" path="res://Resources/boobrie.tres" id="4_gjpho"]
+[ext_resource type="Resource" uid="uid://dnn4vk1uoyg7r" path="res://Resources/boobrie_strong.tres" id="5_p70al"]
+
+[node name="Node2D" type="Node2D" unique_id=608628604]
+
+[node name="Player" parent="." unique_id=1222611898 instance=ExtResource("1_5cjrv")]
+position = Vector2(-3, -1)
+
+[node name="Arch" type="Sprite2D" parent="." unique_id=674781320]
+position = Vector2(-111, -113)
+texture = ExtResource("2_j0p05")
+
+[node name="enemy" parent="." unique_id=1726254242 node_paths=PackedStringArray("player") instance=ExtResource("3_5nsto")]
+position = Vector2(149, -36)
+STATS = ExtResource("4_gjpho")
+player = NodePath("../Player")
+
+[node name="enemy2" parent="." unique_id=1961250637 node_paths=PackedStringArray("player") instance=ExtResource("3_5nsto")]
+position = Vector2(107, -42)
+STATS = ExtResource("5_p70al")
+player = NodePath("../Player")

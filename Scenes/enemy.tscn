@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://651ekch2h7mc"]
+
+[ext_resource type="Script" uid="uid://b7b05bl6vbdcw" path="res://Scripts/enemy.gd" id="1_1f0kj"]
+[ext_resource type="Texture2D" uid="uid://43mv8hdigr1t" path="res://Sprites/boobrie.png" id="2_afpow"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6ntel"]
+radius = 12.0415945
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qamu1"]
+radius = 14.035668
+
+[node name="enemy" type="CharacterBody2D" unique_id=1726254242]
+script = ExtResource("1_1f0kj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=798918531]
+scale = Vector2(2, 2)
+texture = ExtResource("2_afpow")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1487179704]
+scale = Vector2(2, 2)
+shape = SubResource("CircleShape2D_6ntel")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=487854493]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=398386014]
+scale = Vector2(2, 2)
+shape = SubResource("CircleShape2D_qamu1")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
