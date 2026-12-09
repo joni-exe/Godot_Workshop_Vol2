@@ -9,7 +9,7 @@ radius = 12.0415945
 [sub_resource type="CircleShape2D" id="CircleShape2D_qamu1"]
 radius = 14.035668
 
-[node name="enemy" type="CharacterBody2D" unique_id=1726254242]
+[node name="enemy" type="CharacterBody2D" unique_id=1726254242 groups=["ENEMY"]]
 script = ExtResource("1_1f0kj")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=798918531]

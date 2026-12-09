@@ -1,3 +1,45 @@
 [gd_scene format=3 uid="uid://boaqefmitj8dc"]
 
+[ext_resource type="PackedScene" uid="uid://bfp8h6yq4a676" path="res://Scenes/player.tscn" id="1_2llne"]
+[ext_resource type="PackedScene" uid="uid://651ekch2h7mc" path="res://Scenes/enemy.tscn" id="2_joc8x"]
+[ext_resource type="PackedScene" uid="uid://dldt4b1n7g7l0" path="res://Scenes/level_transporter.tscn" id="3_jghel"]
+[ext_resource type="Resource" uid="uid://b1g21xnmy0vbl" path="res://Resources/boobrie.tres" id="3_slnnj"]
+
 [node name="Node2D" type="Node2D" unique_id=1501318385]
+
+[node name="player" parent="." unique_id=1427696588 instance=ExtResource("1_2llne")]
+position = Vector2(594, 313)
+
+[node name="enemy" parent="." unique_id=1726254242 node_paths=PackedStringArray("player") instance=ExtResource("2_joc8x")]
+position = Vector2(169, 144)
+STATS = ExtResource("3_slnnj")
+player = NodePath("../player")
+
+[node name="enemy2" parent="." unique_id=1628423719 node_paths=PackedStringArray("player") instance=ExtResource("2_joc8x")]
+position = Vector2(301, 101)
+STATS = ExtResource("3_slnnj")
+player = NodePath("../player")
+
+[node name="enemy3" parent="." unique_id=1568435604 node_paths=PackedStringArray("player") instance=ExtResource("2_joc8x")]
+position = Vector2(854, 118)
+STATS = ExtResource("3_slnnj")
+player = NodePath("../player")
+
+[node name="enemy4" parent="." unique_id=1662313795 node_paths=PackedStringArray("player") instance=ExtResource("2_joc8x")]
+position = Vector2(948, 234)
+STATS = ExtResource("3_slnnj")
+player = NodePath("../player")
+
+[node name="enemy5" parent="." unique_id=1873594519 node_paths=PackedStringArray("player") instance=ExtResource("2_joc8x")]
+position = Vector2(155, 291)
+STATS = ExtResource("3_slnnj")
+player = NodePath("../player")
+
+[node name="enemy6" parent="." unique_id=1119629828 node_paths=PackedStringArray("player") instance=ExtResource("2_joc8x")]
+position = Vector2(965, 338)
+STATS = ExtResource("3_slnnj")
+player = NodePath("../player")
+
+[node name="LevelTransporter" parent="." unique_id=1909022330 instance=ExtResource("3_jghel")]
+position = Vector2(603, 63)
+level = "res://Scenes/Level2.tscn"

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bvyfhrq8obxct"]
+
+[ext_resource type="Texture2D" uid="uid://c8stckfu66rl2" path="res://Sprites/tower_mecha.png" id="1_llwst"]
+
+[node name="To haremi" type="Node2D" unique_id=2028197608]
+
+[node name="TowerMecha" type="Sprite2D" parent="." unique_id=1976223300]
+position = Vector2(278, 118)
+texture = ExtResource("1_llwst")
+
+[node name="TowerMecha2" type="Sprite2D" parent="." unique_id=1289275403]
+position = Vector2(423, 108)
+texture = ExtResource("1_llwst")
+
+[node name="TowerMecha3" type="Sprite2D" parent="." unique_id=1014664300]
+position = Vector2(691, 100)
+texture = ExtResource("1_llwst")
+
+[node name="TowerMecha4" type="Sprite2D" parent="." unique_id=16335219]
+position = Vector2(971, 125)
+texture = ExtResource("1_llwst")
+
+[node name="TowerMecha5" type="Sprite2D" parent="." unique_id=896940021]
+position = Vector2(564, 85)
+texture = ExtResource("1_llwst")
+
+[node name="TowerMecha6" type="Sprite2D" parent="." unique_id=818786189]
+position = Vector2(836, 100)
+texture = ExtResource("1_llwst")
